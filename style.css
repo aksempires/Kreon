@@ -1,0 +1,68 @@
+/* KREON — Smart Tech Solutions | Dynamic Stylesheet */
+html {
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+  background-color: #090E1C;
+  color: #F8FAFC;
+  scroll-behavior: smooth;
+}
+
+body {
+  max-width: 100%;
+  overflow-x: visible;
+  overflow-x: clip;
+  background-color: #090E1C;
+  color: #F8FAFC;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.bg-circuit-grid {
+  background-image:
+    linear-gradient(to right, rgba(6, 182, 212, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(79, 70, 229, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.glass-dark {
+  background: rgba(11, 17, 32, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.text-tech-gradient {
+  background: linear-gradient(135deg, #38BDF8 0%, #4F46E5 55%, #06B6D4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Smooth single-line auto-sliding review carousel */
+.kreon-slider {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+  padding: 4px 2px 10px;
+}
+.kreon-slider::-webkit-scrollbar {
+  display: none;
+}
+.kreon-slider-track {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 18px;
+  width: max-content;
+}
+.review-slide-card {
+  flex: 0 0 320px;
+  width: 320px;
+}
+@media (max-width: 480px) {
+  .review-slide-card {
+    flex: 0 0 280px;
+    width: 280px;
+  }
+}
