@@ -1,0 +1,459 @@
+{
+  "updatedAt": 1798261800000,
+  "brand": {
+    "name": "KREON",
+    "hindiName": "(क्रियॉन)",
+    "tagline": "SMART TECH SOLUTIONS",
+    "logo": "",
+    "parentUnit": "AKS TECHNOLOGY",
+    "parentVenture": "An AKS EMPIRE Venture",
+    "heroBadge": "AKS TECHNOLOGY • A Venture of AKS EMPIRE",
+    "heroTitleEn1": "Custom Websites & Mobile Apps",
+    "heroTitleEnHighlight": "Built for Growth",
+    "heroDescEn": "Launch a blazing-fast Website or Android/iOS Mobile App tailored for your business. Experience our quality first with a 100% Risk-Free Demo before paying a single rupee.",
+    "heroTitleHi1": "अपने बिज़नेस के लिए",
+    "heroTitleHiHighlight": "कस्टम वेबसाइट और मोबाइल ऐप",
+    "heroDescHi": "अपनी दुकान, स्टार्टअप या कंपनी के लिए तेज़ और मॉडर्न वेबसाइट या Android/iOS मोबाइल ऐप लॉन्च करें। पेमेंट से पहले 100% फ्री डेमो देखें।",
+    "heroStats": [
+      {
+        "value": "100%",
+        "label": "Mobile Responsive",
+        "color": "cyan"
+      },
+      {
+        "value": "Fast",
+        "label": "On-Time Delivery",
+        "color": "indigo"
+      },
+      {
+        "value": "Free",
+        "label": "Demo Included",
+        "color": "sky"
+      }
+    ],
+    "techStack": [
+      {
+        "label": "⚡ Flutter",
+        "color": "cyan"
+      },
+      {
+        "label": "🌐 React & Next.js",
+        "color": "indigo"
+      },
+      {
+        "label": "📱 Android & iOS",
+        "color": "sky"
+      },
+      {
+        "label": "💳 Razorpay & UPI",
+        "color": "emerald"
+      },
+      {
+        "label": "🔒 SSL Cloud Hosting",
+        "color": "slate"
+      }
+    ]
+  },
+  "menu": [
+    {
+      "label": "Services",
+      "labelHi": "सेवाएं",
+      "href": "#services",
+      "visible": true
+    },
+    {
+      "label": "Live Demos",
+      "labelHi": "लाइव डेमो",
+      "href": "#demos",
+      "visible": true
+    },
+    {
+      "label": "Estimator",
+      "labelHi": "बजट कैलकुलेटर",
+      "href": "#estimator",
+      "visible": true
+    },
+    {
+      "label": "Portfolio",
+      "labelHi": "पोर्टफोलियो",
+      "href": "#portfolio",
+      "visible": true
+    },
+    {
+      "label": "FAQ",
+      "labelHi": "सवाल-जवाब",
+      "href": "#faq",
+      "visible": true
+    },
+    {
+      "label": "Free Demo",
+      "labelHi": "फ्री डेमो",
+      "href": "#free-demo",
+      "visible": true
+    }
+  ],
+  "services": [
+    {
+      "id": "web",
+      "title": "Website Creation",
+      "description": "Fast, responsive websites engineered to establish trust and turn visitors into daily customers.",
+      "features": [
+        "Business & Corporate Websites",
+        "E-Commerce Stores with UPI / Razorpay",
+        "Coaching, Clinic & Portfolio Portals",
+        "Technical SEO & Speed Optimization"
+      ],
+      "ctaText": "Request Website Free Demo →",
+      "serviceValue": "Website Creation",
+      "brief": "I want a Free Demo for Website Creation (Business / E-Commerce / Portal).",
+      "accent": "cyan",
+      "icon": "web",
+      "featured": false,
+      "badge": "",
+      "image": ""
+    },
+    {
+      "id": "app",
+      "title": "App Development",
+      "description": "Native-feel Android & iOS mobile applications with intuitive UI and complete admin control.",
+      "features": [
+        "Android & iOS Mobile Apps (Flutter)",
+        "Customer Ordering & Booking Apps",
+        "Admin Panel & Push Notifications",
+        "Google Play Store Publishing Support"
+      ],
+      "ctaText": "Request App Free Demo →",
+      "serviceValue": "App Development",
+      "brief": "I want a Free Demo for Android/iOS App Development.",
+      "accent": "indigo",
+      "icon": "app",
+      "featured": true,
+      "badge": "Most Requested",
+      "image": ""
+    },
+    {
+      "id": "auto",
+      "title": "Smart Tech & Automation",
+      "description": "Complete digital infrastructure, automation, and reliable support under AKS Technology.",
+      "features": [
+        "WhatsApp Business Integration & Alerts",
+        "Custom Domain, SSL & Cloud Hosting",
+        "UI/UX Modernization & Speed Upgrade",
+        "Dedicated Tech Expert Support"
+      ],
+      "ctaText": "Request Automation Demo →",
+      "serviceValue": "Both (Website + App)",
+      "brief": "I want a Free Demo for Smart Tech & Automation + Website/App setup.",
+      "accent": "blue",
+      "icon": "bolt",
+      "featured": false,
+      "badge": "",
+      "image": ""
+    }
+  ],
+  "demos": [
+    {
+      "id": "business",
+      "tabLabel": "Business Website",
+      "badge": "Business & Corporate Website",
+      "title": "High-Converting Brand & Lead Website",
+      "desc": "Designed for agencies, clinics, coaching institutes, and local enterprises to build instant credibility and capture daily inquiries.",
+      "serviceValue": "Website Creation",
+      "brief": "I want a Free Demo similar to the Business Website showcase.",
+      "features": [
+        "Custom Hero, Services & Portfolio Sections",
+        "Instant WhatsApp Lead Capture & Google Maps",
+        "Ultra-Fast Loading & On-Page SEO Setup",
+        "100% Mobile, Tablet & Desktop Responsive"
+      ],
+      "mockupType": "business",
+      "image": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "ecommerce",
+      "tabLabel": "E-Commerce Store",
+      "badge": "E-Commerce Online Store",
+      "title": "Complete Online Store With UPI & Cart",
+      "desc": "Sell your products 24/7 across India with a sleek storefront, category filters, WhatsApp order notifications, and instant UPI checkout.",
+      "serviceValue": "E-Commerce Store",
+      "brief": "I want a Free Demo similar to the E-Commerce Store showcase.",
+      "features": [
+        "Product Catalog, Categories & Smart Search",
+        "Shopping Cart & Razorpay / UPI Checkout",
+        "Easy Admin Panel to Add/Edit Products",
+        "Order Tracking & WhatsApp Invoice Alerts"
+      ],
+      "mockupType": "ecommerce",
+      "image": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "app",
+      "tabLabel": "Service & Booking App",
+      "badge": "Android & iOS Mobile App",
+      "title": "Service, Delivery & Booking Mobile App",
+      "desc": "Put your business directly in your customers’ pockets with real-time bookings, push notifications, and a powerful admin dashboard.",
+      "serviceValue": "App Development",
+      "brief": "I want a Free Demo similar to the Service & Booking App showcase.",
+      "features": [
+        "Native-Feel Flutter Cross-Platform Performance",
+        "Live Booking Slots & Real-Time Status Updates",
+        "Push Notifications for Offers & Orders",
+        "Google Play Store & App Store Publishing"
+      ],
+      "mockupType": "app",
+      "image": "",
+      "liveUrl": ""
+    }
+  ],
+  "packages": [
+    {
+      "id": "starter",
+      "name": "Starter Business Website",
+      "price": 4999,
+      "suffix": "onwards",
+      "description": "Ideal for shops, clinics, coaching centers, agencies & startups.",
+      "features": [
+        "Up to 5 Mobile-Responsive Pages",
+        "Direct WhatsApp & Call Buttons",
+        "Basic Google SEO & Maps Integration",
+        "Free Demo Before Payment"
+      ],
+      "serviceValue": "Website Creation",
+      "featured": false,
+      "badge": "",
+      "accent": "cyan"
+    },
+    {
+      "id": "ecom",
+      "name": "E-Commerce Pro",
+      "price": 11999,
+      "suffix": "onwards",
+      "description": "Complete online store with product catalog, cart & UPI payments.",
+      "features": [
+        "Unlimited Products & Categories",
+        "Razorpay / UPI / GPay / PhonePe",
+        "Easy Admin Panel & Order Alerts",
+        "Free Demo Before Payment"
+      ],
+      "serviceValue": "E-Commerce Store",
+      "featured": true,
+      "badge": "Best Seller",
+      "accent": "indigo"
+    },
+    {
+      "id": "mobileapp",
+      "name": "Custom Android / iOS App",
+      "price": 19999,
+      "suffix": "onwards",
+      "description": "For delivery apps, coaching apps, service booking & brands.",
+      "features": [
+        "Flutter Cross-Platform Performance",
+        "Admin Dashboard & Push Alerts",
+        "Google Play Store Publishing Support",
+        "Free App Prototype Demo Included"
+      ],
+      "serviceValue": "App Development",
+      "featured": false,
+      "badge": "",
+      "accent": "sky"
+    }
+  ],
+  "calculator": {
+    "types": [
+      {
+        "name": "Business Website",
+        "price": 4999,
+        "days": 5,
+        "serviceOption": "Website Creation"
+      },
+      {
+        "name": "E-Commerce Website",
+        "price": 11999,
+        "days": 10,
+        "serviceOption": "E-Commerce Store"
+      },
+      {
+        "name": "Mobile App (Android/iOS)",
+        "price": 19999,
+        "days": 18,
+        "serviceOption": "App Development"
+      },
+      {
+        "name": "Website + App Combo",
+        "price": 24999,
+        "days": 22,
+        "serviceOption": "Both (Website + App)"
+      }
+    ],
+    "addons": [
+      {
+        "name": "UPI / Razorpay Payment",
+        "price": 2000,
+        "days": 2
+      },
+      {
+        "name": "Admin Dashboard",
+        "price": 3500,
+        "days": 4
+      },
+      {
+        "name": "WhatsApp Automation",
+        "price": 1500,
+        "days": 1
+      },
+      {
+        "name": "Play Store Launch",
+        "price": 2500,
+        "days": 3
+      }
+    ]
+  },
+  "portfolio": [
+    {
+      "category": "Mobile App",
+      "metric": "4.9★ Rated",
+      "title": "EduSpark Coaching App",
+      "description": "Complete Android learning platform with live classes, PDF notes, online test series, and instant UPI fee collection for 2,500+ students.",
+      "tags": [
+        "Flutter",
+        "Admin Panel",
+        "Razorpay UPI"
+      ],
+      "accent": "cyan",
+      "image": "",
+      "link": ""
+    },
+    {
+      "category": "E-Commerce Store",
+      "metric": "+210% Orders",
+      "title": "Vindhya Fresh Mart",
+      "description": "Hyperlocal grocery & daily essentials web store with WhatsApp instant order alerts, delivery time slots, and 1-tap UPI checkout.",
+      "tags": [
+        "Next.js Store",
+        "WhatsApp Alerts",
+        "SEO Ready"
+      ],
+      "accent": "indigo",
+      "image": "",
+      "link": ""
+    },
+    {
+      "category": "Healthcare Portal",
+      "metric": "3x Bookings",
+      "title": "CarePlus Clinic",
+      "description": "High-speed multi-specialty healthcare website with doctor schedules, online appointment booking, and automated WhatsApp reminders.",
+      "tags": [
+        "Booking Portal",
+        "99 Speed Score",
+        "Google Maps"
+      ],
+      "accent": "sky",
+      "image": "",
+      "link": ""
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Ankit Tiwari",
+      "role": "Director, Bright Future Academy",
+      "stars": 5,
+      "quote": "Pehle KREON team ne humare institute ke liye Free Demo dikhaya, design itna pasand aaya ki turant app launch karwa liya. Support bahut fast hai!"
+    },
+    {
+      "name": "Priya Verma",
+      "role": "Founder, Ethnic Trends India",
+      "stars": 5,
+      "quote": "AKS Technology delivered our e-commerce store ahead of schedule with seamless UPI & WhatsApp alerts. Truly a premium team under AKS EMPIRE."
+    },
+    {
+      "name": "Dr. R. K. Mishra",
+      "role": "CarePlus Dental & Health",
+      "stars": 5,
+      "quote": "Transparent INR pricing and zero hidden charges. Our clinic appointments doubled within the very first month of going live."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "1. How does the 100% Free Demo process work?",
+      "a": "Simply share your business name and requirements. Our team builds a customized working preview (homepage or app prototype) tailored to your brand at zero cost. You only pay when you approve the demo and decide to go live."
+    },
+    {
+      "q": "2. Do you handle Domain, Cloud Hosting, SSL & Play Store setup?",
+      "a": "Yes! We provide complete end-to-end deployment including custom domain registration, high-speed cloud hosting, free SSL security certificate, and Google Play Store publishing assistance."
+    },
+    {
+      "q": "3. What are the payment milestones?",
+      "a": "₹0 upfront for the initial Free Demo. Once you approve the demo, 50% is paid to start full development, and the remaining 50% is paid only after final testing and launch approval."
+    },
+    {
+      "q": "4. What is the typical delivery timeline?",
+      "a": "A Starter Business Website is delivered in 4–7 days, E-Commerce Stores take 7–12 days, and Custom Android/iOS Mobile Apps are delivered in 15–22 days."
+    }
+  ],
+  "units": [
+    {
+      "name": "AKS EMPIRE",
+      "subtitle": "Main Parent Hub",
+      "icon": "empire",
+      "link": "https://aksempires.github.io/Aks/"
+    },
+    {
+      "name": "SOLVIA",
+      "subtitle": "Online & Finance",
+      "icon": "solvia",
+      "link": "https://aksempires.github.io/Solvia/"
+    },
+    {
+      "name": "ARTHAM",
+      "subtitle": "Insurance & Loans",
+      "icon": "artham",
+      "link": "https://aksempires.github.io/Artham/"
+    },
+    {
+      "name": "ROOMZY",
+      "subtitle": "Room Rentals & PG",
+      "icon": "roomzy",
+      "link": "https://aksempires.github.io/Roomzy/"
+    },
+    {
+      "name": "SAFAR",
+      "subtitle": "Travel & Cabs",
+      "icon": "safar",
+      "link": "https://aksempires.github.io/Safar/"
+    },
+    {
+      "name": "HOMECRAFT",
+      "subtitle": "Home & Interiors",
+      "icon": "homecraft",
+      "link": "https://aksempires.github.io/Homecraft/"
+    }
+  ],
+  "contact": {
+    "callPhone": "+91 78048 72610",
+    "whatsapp": "917804872610",
+    "email": "empiresaks@gmail.com",
+    "office": "100% Online • Rewa (M.P.) & All India",
+    "locationPill": "Rewa & All India",
+    "domainText": "aksempire.com",
+    "domainUrl": "https://aksempires.github.io/Aks/",
+    "footerAbout": "Engineering high-converting Websites, Android/iOS Mobile Apps, and Smart Business Automation across Rewa & All India with a 100% Free Demo guarantee.",
+    "footerCopyright": "KREON — AKS TECHNOLOGY • A Venture of AKS EMPIRE. All Rights Reserved.",
+    "socialTitle": "CONNECT WITH AKS EMPIRE",
+    "socials": {
+      "instagram": "https://www.instagram.com/aks_empires?gwpx=MWc4aGs0NW8wc2VoYg==",
+      "facebook": "https://www.facebook.com/share/1FHucmRz3Z/",
+      "youtube": "https://www.youtube.com/channel/UC1mTWSUuj5QJGnz1FOPQQjw",
+      "telegram": "https://t.me/aks_empires",
+      "x": ""
+    }
+  },
+  "assistant": {
+    "enabled": true,
+    "name": "Ask Aksa",
+    "subtitle": "AKS EMPIRE • Kreon Tech Assistant",
+    "greetingEn": "Namaste! I'm Aksa from AKS EMPIRE. Looking for a Website, E-Commerce Store, QR Menu, or Mobile App from Kreon with a 100% Free Demo?",
+    "greetingHi": "नमस्ते! मैं अक्सा (AKS EMPIRE) हूँ। क्या आप Kreon से 100% फ्री डेमो के साथ वेबसाइट, ई-कॉमर्स स्टोर, QR मेन्यू या मोबाइल ऐप बनवाना चाहते हैं?"
+  }
+}
